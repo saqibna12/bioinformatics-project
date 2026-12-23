@@ -1,0 +1,2 @@
+id,length,gc_percent,orf_strand,orf_start,orf_end,orf_length_nt,protein_length_aa
+seq1,39,56.41,+,1,24,24,7
